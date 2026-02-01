@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acoustic | The Music Universe</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cursor Follower -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-outline" id="cursorOutline"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon"> ♪ </span>
+                Acoustic | The Music Universe
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item" data-section="discover">
+                    <span>Discover</span>
+                    <div class="sound-wave">
+                        <span class="sound-bar"></span>
+                        <span class="sound-bar"></span>
+                        <span class="sound-bar"></span>
+                        <span class="sound-bar"></span>
+                        <span class="sound-bar"></span>
+                    </div>
+                </li>
+                <li class="nav-item" data-section="trending">
+                    <span>Trending</span>
+                    <div class="sound-wave">
+                        <span class="sound-bar"></span>
+                        <span class="sound-bar"></span>
+                        <span class="sound-bar"></span>
+                        <span class="sound-bar"></span>
+                        <span class="sound-bar"></span>
+                    </div>
+                </li>
+                <li class="nav-item" data-section="playlists">
+                    <span>Playlists</span>
+                    <div class="sound-wave">
+                        <span class="sound-bar"></span>
+                        <span class="sound-bar"></span>
+                        <span class="sound-bar"></span>
+                        <span class="sound-bar"></span>
+                        <span class="sound-bar"></span>
+                    </div>
+                </li>
+                <li class="nav-item" data-section="artists">
+                    <span>Artists</span>
+                    <div class="sound-wave">
+                        <span class="sound-bar"></span>
+                        <span class="sound-bar"></span>
+                        <span class="sound-bar"></span>
+                        <span class="sound-bar"></span>
+                        <span class="sound-bar"></span>
+                    </div>
+                </li>
+                <li class="nav-item" data-section="premium">
+                    <span>Premium</span>
+                    <div class="sound-wave">
+                        <span class="sound-bar"></span>
+                        <span class="sound-bar"></span>
+                        <span class="sound-bar"></span>
+                        <span class="sound-bar"></span>
+                        <span class="sound-bar"></span>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Discover Section -->
+    <section id="discover" class="section">
+        <div class="music-notes-bg">
+            <div class="music-note">♪</div>
+            <div class="music-note">♫</div>
+            <div class="music-note">♬</div>
+            <div class="music-note">♭</div>
+            <div class="music-note">♮</div>
+            <div class="music-note">♯</div>
+        </div>
+        
+        <div class="piano-keys">
+            <div class="key white-key"><div class="black-key"></div></div>
+            <div class="key white-key"><div class="black-key"></div></div>
+            <div class="key white-key"></div>
+            <div class="key white-key"><div class="black-key"></div></div>
+            <div class="key white-key"><div class="black-key"></div></div>
+            <div class="key white-key"><div class="black-key"></div></div>
+            <div class="key white-key"></div>
+            <div class="key white-key"><div class="black-key"></div></div>
+            <div class="key white-key"><div class="black-key"></div></div>
+            <div class="key white-key"></div>
+            <div class="key white-key"><div class="black-key"></div></div>
+            <div class="key white-key"><div class="black-key"></div></div>
+        </div>
+
+        <div class="section-content">
+            <div class="badge"> Explore Music 🎵</div>
+            <h1 class="section-title discover-title">
+                Discover Your <br>
+                <span class="gradient-text">Sound Journey !</span>
+            </h1>
+            <p class="section-subtitle">
+                Millions of tracks curated just for you. Experience music like never before with AI-powered recommendations and crystal-clear audio quality.
+            </p>
+            <div class="cta-group">
+                <button class="cta-button primary">
+                    <span>Start Listening Free</span>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+                <button class="cta-button secondary">Explore Plans</button>
+            </div>
+            <div class="stats-row">
+                <div class="stat-item">
+                    <div class="stat-number">50M+</div>
+                    <div class="stat-label">Active Users</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">100M+</div>
+                    <div class="stat-label">Songs</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">4M+</div>
+                    <div class="stat-label">Podcasts</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="floating-equalizer">
+            <div class="eq-bar"></div>
+            <div class="eq-bar"></div>
+            <div class="eq-bar"></div>
+            <div class="eq-bar"></div>
+            <div class="eq-bar"></div>
+        </div>
+    </section>
+
+    <!-- Trending Section -->
+    <section id="trending" class="section">
+        <!-- Drum Kit Animation -->
+        <div class="drumkit-bg">
+            <div class="drum-piece bass-drum">
+                <div class="drum-head"></div>
+                <div class="drum-rim"></div>
+            </div>
+            <div class="drum-piece snare-drum">
+                <div class="drum-head"></div>
+                <div class="drum-rim"></div>
+                <div class="snare-wires"></div>
+            </div>
+            <div class="drum-piece tom-drum tom-1">
+                <div class="drum-head"></div>
+                <div class="drum-rim"></div>
+            </div>
+            <div class="drum-piece tom-drum tom-2">
+                <div class="drum-head"></div>
+                <div class="drum-rim"></div>
+            </div>
+            <div class="cymbal hi-hat">
+                <div class="cymbal-top"></div>
+                <div class="cymbal-bottom"></div>
+                <div class="cymbal-stand"></div>
+            </div>
+            <div class="cymbal crash">
+                <div class="cymbal-disk"></div>
+                <div class="cymbal-stand"></div>
+            </div>
+            <div class="cymbal ride">
+                <div class="cymbal-disk"></div>
+                <div class="cymbal-stand"></div>
+            </div>
+            <div class="drumstick stick-1"></div>
+            <div class="drumstick stick-2"></div>
+        </div>
+
+        <div class="section-content">
+            <div class="section-header">
+                <div>
+                    <div class="badge"> Hot Vibes 🔥 </div>
+                    <h2 class="section-title trending-title">What's <span class="gradient-text">Trending ...</span></h2>
+                    <p class="section-subtitle">The Sound Everyone's Obsessed With</p>
+                </div>
+            </div>
+            
+            <div class="trending-grid">
+                <div class="trending-card card-1">
+                    <div class="card-glow"></div>
+                    <div class="card-icon">🌎 </div>
+                    <div class="card-number">#1</div>
+                    <h3 class="card-title">Global Top 50</h3>
+                    <p class="card-description">The most played songs right now across the globe</p>
+                    <div class="card-footer">
+                        <span class="listeners">40M+ listeners</span>
+                        <button class="play-btn">▶</button>
+                    </div>
+                </div>
+
+                <div class="trending-card card-2">
+                    <div class="card-glow"></div>
+                    <div class="card-icon">⚡</div>
+                    <div class="card-number">#2</div>
+                    <h3 class="card-title">Viral Hits</h3>
+                    <p class="card-description">Tracks exploding on TikTok and Instagram reels</p>
+                    <div class="card-footer">
+                        <span class="listeners">35M+ listeners</span>
+                        <button class="play-btn">▶</button>
+                    </div>
+                </div>
+
+                <div class="trending-card card-3">
+                    <div class="card-glow"></div>
+                    <div class="card-icon">🌟</div>
+                    <div class="card-number">#3</div>
+                    <h3 class="card-title">New Music Friday</h3>
+                    <p class="card-description">Fresh releases from your favorite artists</p>
+                    <div class="card-footer">
+                        <span class="listeners">28M+ listeners</span>
+                        <button class="play-btn">▶</button>
+                    </div>
+                </div>
+
+                <div class="trending-card card-4">
+                    <div class="card-glow"></div>
+                    <div class="card-icon">🎸</div>
+                    <div class="card-number">#4</div>
+                    <h3 class="card-title">Rock Legends</h3>
+                    <p class="card-description">Timeless classics that never get old</p>
+                    <div class="card-footer">
+                        <span class="listeners">22M+ listeners</span>
+                        <button class="play-btn">▶</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Playlists Section -->
+    <section id="playlists" class="section">
+        <!-- Electric Guitar Animation -->
+        <div class="guitar-bg">
+            <div class="guitar-body">
+                <div class="guitar-pickguard"></div>
+                <div class="guitar-pickup pickup-1"></div>
+                <div class="guitar-pickup pickup-2"></div>
+                <div class="guitar-pickup pickup-3"></div>
+                <div class="guitar-bridge"></div>
+                <div class="guitar-knob knob-1"></div>
+                <div class="guitar-knob knob-2"></div>
+                <div class="guitar-knob knob-3"></div>
+                <div class="guitar-jack"></div>
+            </div>
+            <div class="guitar-neck">
+                <div class="guitar-fret" style="top: 0%"></div>
+                <div class="guitar-fret" style="top: 14%"></div>
+                <div class="guitar-fret" style="top: 28%"></div>
+                <div class="guitar-fret" style="top: 42%"></div>
+                <div class="guitar-fret" style="top: 56%"></div>
+                <div class="guitar-fret" style="top: 70%"></div>
+                <div class="fret-marker marker-3"></div>
+                <div class="fret-marker marker-5"></div>
+            </div>
+            <div class="guitar-headstock">
+                <div class="tuning-peg peg-1"></div>
+                <div class="tuning-peg peg-2"></div>
+                <div class="tuning-peg peg-3"></div>
+                <div class="tuning-peg peg-4"></div>
+                <div class="tuning-peg peg-5"></div>
+                <div class="tuning-peg peg-6"></div>
+            </div>
+            <div class="guitar-strings-animated">
+                <div class="guitar-string"></div>
+                <div class="guitar-string"></div>
+                <div class="guitar-string"></div>
+                <div class="guitar-string"></div>
+                <div class="guitar-string"></div>
+                <div class="guitar-string"></div>
+            </div>
+        </div>
+
+        <div class="section-content">
+            <div class="section-header">
+                <div>
+                    <div class="badge">Curated 🎧</div>
+                    <h2 class="section-title playlists-title">Mood-Based <span class="gradient-text">Playlists</span></h2>
+                    <p class="section-subtitle">Perfect collections for every moment of your day</p>
+                </div>
+            </div>
+            
+            <div class="playlists-grid">
+                <div class="playlist-card" style="--card-color: #da5cf6;">
+                    <div class="playlist-cover">
+                        <div class="playlist-icon">☀️</div>
+                        <div class="playlist-overlay">
+                            <button class="playlist-play">▶ Play</button>
+                        </div>
+                    </div>
+                    <div class="playlist-info">
+                        <h3 class="playlist-title">Morning Energy</h3>
+                        <p class="playlist-meta">50 songs • 3h 20min</p>
+                        <p class="playlist-desc">Start your day with uplifting beats</p>
+                    </div>
+                </div>
+
+                <div class="playlist-card" style="--card-color: #ec4899;">
+                    <div class="playlist-cover">
+                        <div class="playlist-icon">💪</div>
+                        <div class="playlist-overlay">
+                            <button class="playlist-play">▶ Play</button>
+                        </div>
+                    </div>
+                    <div class="playlist-info">
+                        <h3 class="playlist-title">Workout Beast</h3>
+                        <p class="playlist-meta">75 songs • 4h 45min</p>
+                        <p class="playlist-desc">High-energy gym motivation</p>
+                    </div>
+                </div>
+
+                <div class="playlist-card" style="--card-color: #22c55e;">
+                    <div class="playlist-cover">
+                        <div class="playlist-icon">🏆</div>
+                        <div class="playlist-overlay">
+                            <button class="playlist-play">▶ Play</button>
+                        </div>
+                    </div>
+                    <div class="playlist-info">
+                        <h3 class="playlist-title">Focus Flow</h3>
+                        <p class="playlist-meta">100 songs • 6h 30min</p>
+                        <p class="playlist-desc">Deep work and concentration</p>
+                    </div>
+                </div>
+
+                <div class="playlist-card" style="--card-color: #064ed4;">
+                    <div class="playlist-cover">
+                        <div class="playlist-icon">🌙</div>
+                        <div class="playlist-overlay">
+                            <button class="playlist-play">▶ Play</button>
+                        </div>
+                    </div>
+                    <div class="playlist-info">
+                        <h3 class="playlist-title">Midnight Drive</h3>
+                        <p class="playlist-meta">60 songs • 4h 10min</p>
+                        <p class="playlist-desc">Late night cruising vibes</p>
+                    </div>
+                </div>
+
+                <div class="playlist-card" style="--card-color: #6e4a0a;">
+                    <div class="playlist-cover">
+                        <div class="playlist-icon">☕</div>
+                        <div class="playlist-overlay">
+                            <button class="playlist-play">▶ Play</button>
+                        </div>
+                    </div>
+                    <div class="playlist-info">
+                        <h3 class="playlist-title">Coffee Shop</h3>
+                        <p class="playlist-meta">80 songs • 5h 15min</p>
+                        <p class="playlist-desc">Acoustic chill and jazz</p>
+                    </div>
+                </div>
+
+                <div class="playlist-card" style="--card-color: #ef4444;">
+                    <div class="playlist-cover">
+                        <div class="playlist-icon">❤️</div>
+                        <div class="playlist-overlay">
+                            <button class="playlist-play">▶ Play</button>
+                        </div>
+                    </div>
+                    <div class="playlist-info">
+                        <h3 class="playlist-title">Love Songs</h3>
+                        <p class="playlist-meta">90 songs • 6h 5min</p>
+                        <p class="playlist-desc">Romance and emotions</p>
+                    </div>
+                </div>
+
+                <div class="playlist-card" style="--card-color: #efbf44;">
+                    <div class="playlist-cover">
+                        <div class="playlist-icon">💔</div>
+                        <div class="playlist-overlay">
+                            <button class="playlist-play">▶ Play</button>
+                        </div>
+                    </div>
+                    <div class="playlist-info">
+                        <h3 class="playlist-title">Heartbreak Songs</h3>
+                        <p class="playlist-meta">70 songs • 4h 45min</p>
+                        <p class="playlist-desc">Emotional Damage and Broken Trust</p>
+                    </div>
+                </div>
+
+                <div class="playlist-card" style="--card-color: #44b3ef;">
+                    <div class="playlist-cover">
+                        <div class="playlist-icon">🚗</div>
+                        <div class="playlist-overlay">
+                            <button class="playlist-play">▶ Play</button>
+                        </div>
+                    </div>
+                    <div class="playlist-info">
+                        <h3 class="playlist-title"> Highway Vibes</h3>
+                        <p class="playlist-meta">75 songs • 4h 55min</p>
+                        <p class="playlist-desc">Drive and Drift</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Artists Section -->
+    <section id="artists" class="section">
+        <!-- Harmonium/Keyboard Animation -->
+        <div class="harmonium-bg">
+            <div class="harmonium-body">
+                <div class="harmonium-bellows bellows-1"></div>
+                <div class="harmonium-bellows bellows-2"></div>
+                <div class="harmonium-bellows bellows-3"></div>
+                <div class="harmonium-bellows bellows-4"></div>
+            </div>
+            <div class="harmonium-keyboard">
+                <div class="harm-key white" style="left: 0%"></div>
+                <div class="harm-key black" style="left: 6%"></div>
+                <div class="harm-key white" style="left: 8%"></div>
+                <div class="harm-key black" style="left: 14%"></div>
+                <div class="harm-key white" style="left: 16%"></div>
+                <div class="harm-key white" style="left: 24%"></div>
+                <div class="harm-key black" style="left: 30%"></div>
+                <div class="harm-key white" style="left: 32%"></div>
+                <div class="harm-key black" style="left: 38%"></div>
+                <div class="harm-key white" style="left: 40%"></div>
+                <div class="harm-key black" style="left: 46%"></div>
+                <div class="harm-key white" style="left: 48%"></div>
+            </div>
+            <div class="harmonium-stops">
+                <div class="stop"></div>
+                <div class="stop"></div>
+                <div class="stop"></div>
+                <div class="stop"></div>
+            </div>
+        </div>
+
+        <div class="section-content">
+            <div class="section-header">
+                <div>
+                    <div class="badge">Top Artists ⭐</div>
+                    <h2 class="section-title artists-title">Featured <span class="gradient-text">Artists</span></h2>
+                    <p class="section-subtitle">The stars you love, right here</p>
+                </div>
+            </div>
+            
+            <div class="artists-grid">
+                <div class="artist-card">
+                    <div class="artist-image">
+                        <img src=".\artists\diljit.png" alt="Artist">
+                        <div class="artist-overlay">
+                            <button class="artist-follow">+ Follow</button>
+                        </div>
+                        <div class="verified-badge">✓</div>
+                    </div>
+                    <div class="artist-info">
+                        <h3 class="artist-name">Diljit Dosanjh</h3>
+                        <p class="artist-genre">Indian Pop • R&B</p>
+                        <div class="artist-stats">
+                            <div class="stat">
+                                <span class="stat-value">45.2M</span>
+                                <span class="stat-label">Monthly Listeners</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="artist-card">
+                    <div class="artist-image">
+                        <img src=".\artists\jordan.png" alt="Artist">
+                        <div class="artist-overlay">
+                            <button class="artist-follow">+ Follow</button>
+                        </div>
+                        <div class="verified-badge">✓</div>
+                    </div>
+                    <div class="artist-info">
+                        <h3 class="artist-name">Jordan Sandhu</h3>
+                        <p class="artist-genre">Punjabi Hip-Hop • Rap</p>
+                        <div class="artist-stats">
+                            <div class="stat">
+                                <span class="stat-value">38.7M</span>
+                                <span class="stat-label">Monthly Listeners</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="artist-card">
+                    <div class="artist-image">
+                        <img src=".\artists\nirvair.png" alt="Artist">
+                        <div class="artist-overlay">
+                            <button class="artist-follow">+ Follow</button>
+                        </div>
+                        <div class="verified-badge">✓</div>
+                    </div>
+                    <div class="artist-info">
+                        <h3 class="artist-name">Nirvair Pannu</h3>
+                        <p class="artist-genre">Punjabi Pop • Ballads</p>
+                        <div class="artist-stats">
+                            <div class="stat">
+                                <span class="stat-value">29.3M</span>
+                                <span class="stat-label">Monthly Listeners</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="artist-card">
+                    <div class="artist-image">
+                        <img src=".\artists\sartaj.png" alt="Artist">
+                        <div class="artist-overlay">
+                            <button class="artist-follow">+ Follow</button>
+                        </div>
+                        <div class="verified-badge">✓</div>
+                    </div>
+                    <div class="artist-info">
+                        <h3 class="artist-name">Satinder Sartaj</h3>
+                        <p class="artist-genre">Sufi Music • Punjabi folk</p>
+                        <div class="artist-stats">
+                            <div class="stat">
+                                <span class="stat-value">44.1M</span>
+                                <span class="stat-label">Monthly Listeners</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="artist-card">
+                    <div class="artist-image">
+                        <img src=".\artists\gaurav.png" alt="Artist">
+                        <div class="artist-overlay">
+                            <button class="artist-follow">+ Follow</button>
+                        </div>
+                        <div class="verified-badge">✓</div>
+                    </div>
+                    <div class="artist-info">
+                        <h3 class="artist-name">Gaurav Hundl</h3>
+                        <p class="artist-genre">Hip-Hop • Contemporary</p>
+                        <div class="artist-stats">
+                            <div class="stat">
+                                <span class="stat-value">49.5M</span>
+                                <span class="stat-label">Monthly Listeners</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="artist-card">
+                    <div class="artist-image">
+                        <img src=".\artists\arjan.png" alt="Artist">
+                        <div class="artist-overlay">
+                            <button class="artist-follow">+ Follow</button>
+                        </div>
+                        <div class="verified-badge">✓</div>
+                    </div>
+                    <div class="artist-info">
+                        <h3 class="artist-name">Arjan Dhillon</h3>
+                        <p class="artist-genre">Hip-Hop • R&B</p>
+                        <div class="artist-stats">
+                            <div class="stat">
+                                <span class="stat-value">25.6M</span>
+                                <span class="stat-label">Monthly Listeners</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Premium Section -->
+    <section id="premium" class="section">
+        <!-- Tabla and Music Player Animation -->
+        <div class="tabla-bg">
+            <div class="tabla tabla-left">
+                <div class="tabla-head">
+                    <div class="tabla-center"></div>
+                    <div class="tabla-ring ring-1"></div>
+                    <div class="tabla-ring ring-2"></div>
+                </div>
+                <div class="tabla-body"></div>
+            </div>
+            <div class="tabla tabla-right">
+                <div class="tabla-head">
+                    <div class="tabla-center"></div>
+                    <div class="tabla-ring ring-1"></div>
+                    <div class="tabla-ring ring-2"></div>
+                </div>
+                <div class="tabla-body"></div>
+            </div>
+        </div>
+        
+        <div class="music-player-bg">
+            <div class="player-body">
+                <div class="player-screen">
+                    <div class="waveform">
+                        <div class="wave-bar" style="height: 40%"></div>
+                        <div class="wave-bar" style="height: 70%"></div>
+                        <div class="wave-bar" style="height: 50%"></div>
+                        <div class="wave-bar" style="height: 90%"></div>
+                        <div class="wave-bar" style="height: 60%"></div>
+                        <div class="wave-bar" style="height: 80%"></div>
+                        <div class="wave-bar" style="height: 45%"></div>
+                        <div class="wave-bar" style="height: 75%"></div>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill"></div>
+                    </div>
+                </div>
+                <div class="player-controls">
+                    <div class="control-btn prev"></div>
+                    <div class="control-btn play"></div>
+                    <div class="control-btn next"></div>
+                </div>
+                <div class="volume-slider">
+                    <div class="volume-fill"></div>
+                </div>
+            </div>
+            <div class="cd-disk">
+                <div class="cd-hole"></div>
+                <div class="cd-reflection"></div>
+            </div>
+        </div>
+
+        <div class="section-content premium-content">
+            <div class="premium-badge-lg">Premium 👑</div>
+            <h2 class="section-title premium-title">
+                Unlock <span class="gradient-text">Everything</span>
+            </h2>
+            <p class="section-subtitle premium-subtitle">
+                Experience music without limits. Premium features designed for true music lovers.
+            </p>
+            
+            <div class="premium-features">
+                <div class="feature-card premium-feature">
+                    <div class="feature-icon-wrapper">
+                        <div class="feature-icon">🎧</div>
+                    </div>
+                    <h3 class="feature-title">Ad-Free Listening</h3>
+                    <p class="feature-description">Enjoy uninterrupted music without any advertisements</p>
+                </div>
+
+                <div class="feature-card premium-feature">
+                    <div class="feature-icon-wrapper">
+                        <div class="feature-icon">📲</div>
+                    </div>
+                    <h3 class="feature-title">Download & Go</h3>
+                    <p class="feature-description">Listen offline with unlimited downloads</p>
+                </div>
+
+                <div class="feature-card premium-feature">
+                    <div class="feature-icon-wrapper">
+                        <div class="feature-icon">🔊</div>
+                    </div>
+                    <h3 class="feature-title">Ultra HD Audio</h3>
+                    <p class="feature-description">Crystal clear 320kbps lossless quality</p>
+                </div>
+
+                <div class="feature-card premium-feature">
+                    <div class="feature-icon-wrapper">
+                        <div class="feature-icon">⏭️</div>
+                    </div>
+                    <h3 class="feature-title">Unlimited Skips</h3>
+                    <p class="feature-description">Skip as many tracks as you want</p>
+                </div>
+
+                <div class="feature-card premium-feature">
+                    <div class="feature-icon-wrapper">
+                        <div class="feature-icon">🎵</div>
+                    </div>
+                    <h3 class="feature-title">Lyrics Integration</h3>
+                    <p class="feature-description">Real-time lyrics for every song</p>
+                </div>
+
+                <div class="feature-card premium-feature">
+                    <div class="feature-icon-wrapper">
+                        <div class="feature-icon">🎤</div>
+                    </div>
+                    <h3 class="feature-title">Early Access</h3>
+                    <p class="feature-description">Get new releases before everyone else</p>
+                </div>
+            </div>
+
+            <div class="pricing-cards">
+                <div class="price-card">
+                    <div class="price-header">
+                        <h4 class="price-plan">Individual</h4>
+                        <div class="price-amount">
+                            <span class="currency">₹</span>
+                            <span class="amount">39.99</span>
+                            <span class="period">/month</span>
+                        </div>
+                    </div>
+                    <ul class="price-features">
+                        <li>✓ 1 Premium account</li>
+                        <li>✓ Ad-free music</li>
+                        <li>✓ Download songs</li>
+                        <li>✓ High quality audio</li>
+                    </ul>
+                    <button class="cta-button secondary">Get Started</button>
+                </div>
+
+                <div class="price-card featured">
+                    <div class="popular-tag">Most Popular</div>
+                    <div class="price-header">
+                        <h4 class="price-plan">Family</h4>
+                        <div class="price-amount">
+                            <span class="currency">₹</span>
+                            <span class="amount">99.99</span>
+                            <span class="period">/month</span>
+                        </div>
+                    </div>
+                    <ul class="price-features">
+                        <li>✓ Up to 6 Premium accounts</li>
+                        <li>✓ Family Mix playlist</li>
+                        <li>✓ Block explicit music</li>
+                        <li>✓ All Individual features</li>
+                    </ul>
+                    <button class="cta-button primary">Get Started</button>
+                </div>
+
+                <div class="price-card">
+                    <div class="price-header">
+                        <h4 class="price-plan">Student</h4>
+                        <div class="price-amount">
+                            <span class="currency">₹</span>
+                            <span class="amount">19.99</span>
+                            <span class="period">/month</span>
+                        </div>
+                    </div>
+                    <ul class="price-features">
+                        <li>✓ 1 Premium account</li>
+                        <li>✓ Student discount</li>
+                        <li>✓ All Individual features</li>
+                        <li>✓ Verification required</li>
+                    </ul>
+                    <button class="cta-button secondary">Get Started</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
